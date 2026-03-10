@@ -8,10 +8,8 @@ This repository is structured for publishing Agent Skills / skills.sh-compatible
 
 ## Install from GitHub
 
-Replace `<owner>/<repo>` with the final GitHub repository path:
-
 ```bash
-npx skills add https://github.com/<owner>/<repo> --skill ppt-audio-to-video
+npx skills add https://github.com/lzfxxx/ppt-audio-to-video-skill --skill ppt-audio-to-video
 ```
 
 ## Repository layout
